@@ -3760,7 +3760,12 @@
   },
   "/engagements/acorns": {
    "groups": {
-    "Acorns Targets": {
+    "\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588": {
+     "desc": "da39a3ee5e6b",
+     "in": false,
+     "reward": null
+    },
+    "\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588": {
      "desc": "da39a3ee5e6b",
      "in": true,
      "reward": {
@@ -3773,77 +3778,64 @@
       "p4MaxCents": 20000,
       "p4MinCents": 10000
      }
-    },
-    "Out of Scope": {
-     "desc": "da39a3ee5e6b",
-     "in": false,
-     "reward": null
     }
    },
    "name": "Acorns Grow, Inc.",
    "targets": {
-    "api|https://graphql.acorns.com": {
+    "api|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588": {
      "cat": "api",
      "desc": "da39a3ee5e6b",
-     "group": "Acorns Targets",
+     "group": "\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588",
      "in": true,
-     "name": "https://graphql.acorns.com",
-     "uri": "https://graphql.acorns.com"
-    },
-    "other|Acorns for Android": {
-     "cat": "other",
-     "desc": "da39a3ee5e6b",
-     "group": "Acorns Targets",
-     "in": true,
-     "name": "Acorns for Android",
-     "uri": "https://play.google.com/store/apps/details?id=com.acorns.android&hl=en_US&gl=US"
-    },
-    "other|Acorns for iOS": {
-     "cat": "other",
-     "desc": "da39a3ee5e6b",
-     "group": "Acorns Targets",
-     "in": true,
-     "name": "Acorns for iOS",
-     "uri": "https://apps.apple.com/us/app/acorns-invest-spare-change/id883324671"
-    },
-    "website|*.acorns.com/": {
-     "cat": "website",
-     "desc": "da39a3ee5e6b",
-     "group": "Acorns Targets",
-     "in": true,
-     "name": "*.acorns.com/",
-     "uri": "https://acorns.com/"
-    },
-    "website|grow.acorns.com": {
-     "cat": "website",
-     "desc": "da39a3ee5e6b",
-     "group": "Out of Scope",
-     "in": false,
-     "name": "grow.acorns.com",
+     "name": "\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588",
      "uri": ""
     },
-    "website|https://www.pixpay.fr/": {
-     "cat": "website",
+    "other|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588": {
+     "cat": "other",
      "desc": "da39a3ee5e6b",
-     "group": "Acorns Targets",
+     "group": "\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588",
      "in": true,
-     "name": "https://www.pixpay.fr/",
-     "uri": "https://www.pixpay.fr/"
-    },
-    "website|share.acorns.com": {
-     "cat": "website",
-     "desc": "da39a3ee5e6b",
-     "group": "Out of Scope",
-     "in": false,
-     "name": "share.acorns.com",
+     "name": "\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588",
      "uri": ""
     },
-    "website|store.acorns.com": {
+    "other|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588": {
+     "cat": "other",
+     "desc": "da39a3ee5e6b",
+     "group": "\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588",
+     "in": true,
+     "name": "\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588",
+     "uri": ""
+    },
+    "website|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588": {
      "cat": "website",
      "desc": "da39a3ee5e6b",
-     "group": "Out of Scope",
+     "group": "\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588",
+     "in": true,
+     "name": "\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588",
+     "uri": ""
+    },
+    "website|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588",
      "in": false,
-     "name": "store.acorns.com",
+     "name": "\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588",
+     "uri": ""
+    },
+    "website|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588",
+     "in": false,
+     "name": "\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588",
+     "uri": ""
+    },
+    "website|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588",
+     "in": true,
+     "name": "\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588",
      "uri": ""
     }
    }
