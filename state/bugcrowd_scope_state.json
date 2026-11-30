@@ -94,7 +94,6 @@
   "/engagements/cisco-cpx-vdp",
   "/engagements/cisco-meraki-vdp-pro",
   "/engagements/cisconetworking",
-  "/engagements/citi",
   "/engagements/city-of-vienna-mbb-og",
   "/engagements/classdojo",
   "/engagements/clickhouse",
@@ -14523,27 +14522,6 @@
      "group": "Out of Scope",
      "in": false,
      "name": "smhelp.meraki.com",
-     "uri": ""
-    }
-   }
-  },
-  "/engagements/citi": {
-   "groups": {
-    "In-Scope": {
-     "desc": "da39a3ee5e6b",
-     "in": true,
-     "reward": null
-    }
-   },
-   "missing_since": 1795455037.3869019,
-   "name": "Citi's Responsible Disclosure Program",
-   "targets": {
-    "website|Any Citigroup owned asset": {
-     "cat": "website",
-     "desc": "da39a3ee5e6b",
-     "group": "In-Scope",
-     "in": true,
-     "name": "Any Citigroup owned asset",
      "uri": ""
     }
    }
