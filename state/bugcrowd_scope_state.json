@@ -9135,12 +9135,12 @@
    },
    "name": "AXIS OS",
    "targets": {
-    "iot|AXIS OS": {
+    "iot|AXIS OS 13": {
      "cat": "iot",
      "desc": "da39a3ee5e6b",
      "group": "AXIS OS ",
      "in": true,
-     "name": "AXIS OS",
+     "name": "AXIS OS 13",
      "uri": ""
     }
    }
