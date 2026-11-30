@@ -15365,6 +15365,56 @@
     "tooling": null
    }
   },
+  "73777d40-cbe2-4ab4-b352-2c37002e4410": {
+   "assets": {
+    "Wildcard|*.brightstaffing.be": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "*.brightstaffing.be",
+     "in": true,
+     "tier": "Tier 2",
+     "type": "Wildcard"
+    },
+    "Wildcard|*.easypay-group.com": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "*.easypay-group.com",
+     "in": true,
+     "tier": "Tier 2",
+     "type": "Wildcard"
+    },
+    "Wildcard|*.infino.be": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "*.infino.be",
+     "in": true,
+     "tier": "Tier 2",
+     "type": "Wildcard"
+    },
+    "Wildcard|*.parentia.be": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "*.parentia.be",
+     "in": true,
+     "tier": "Tier 2",
+     "type": "Wildcard"
+    },
+    "Wildcard|*.partena-professional.be": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "*.partena-professional.be",
+     "in": true,
+     "tier": "Tier 2",
+     "type": "Wildcard"
+    }
+   },
+   "name": "Partena Professional VDP",
+   "program": {
+    "bounty": "0.0 - 0.0 EUR",
+    "confidentiality": "Public"
+   },
+   "rules": {
+    "desc": "e79fb2f6c4f7",
+    "safe_harbour": true,
+    "testing": "21ce59b2c31a",
+    "tooling": null
+   }
+  },
   "74487239-8b49-4af1-b28e-80b353a7ce2b": {
    "assets": {
     "Url|https://data-collection.dev.survey.dps.kone.com": {
