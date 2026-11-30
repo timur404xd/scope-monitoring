@@ -50334,13 +50334,21 @@
      "name": "Confluence app back-end",
      "uri": "https://confluence.requirementyogi.com"
     },
-    "website|Documentation (Out of scope)": {
+    "website|Corporate website (Out of scope)  - https://www.requirementyogi.com": {
      "cat": "website",
      "desc": "da39a3ee5e6b",
      "group": "Out of scope",
      "in": false,
-     "name": "Documentation (Out of scope)",
-     "uri": "https://docs.requirementyogi.com"
+     "name": "Corporate website (Out of scope)  - https://www.requirementyogi.com",
+     "uri": ""
+    },
+    "website|Documentation (Out of scope) - https://docs.requirementyogi.com": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "Out of scope",
+     "in": false,
+     "name": "Documentation (Out of scope) - https://docs.requirementyogi.com",
+     "uri": ""
     },
     "website|Jira app back-end": {
      "cat": "website",
