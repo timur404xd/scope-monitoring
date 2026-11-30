@@ -31994,6 +31994,13 @@
      "tier": "Tier 1",
      "type": "Url"
     },
+    "Url|mcp.truelayer.com": {
+     "desc": "beec417123c0",
+     "endpoint": "mcp.truelayer.com",
+     "in": true,
+     "tier": "Tier 3",
+     "type": "Url"
+    },
     "Url|onboarding-api.truelayer.com": {
      "desc": "8ce9be7370f0",
      "endpoint": "onboarding-api.truelayer.com",
