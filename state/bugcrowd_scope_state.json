@@ -192,6 +192,7 @@
   "/engagements/gsa-vdp",
   "/engagements/gusto-vdp",
   "/engagements/hackme",
+  "/engagements/hackme-QA",
   "/engagements/healthifyme",
   "/engagements/hemi",
   "/engagements/herocoders",
@@ -24549,6 +24550,79 @@
     }
    },
    "name": "Hack Me!",
+   "targets": {
+    "api|Crowdcontrol": {
+     "cat": "api",
+     "desc": "da39a3ee5e6b",
+     "group": "Out of Scope",
+     "in": false,
+     "name": "Crowdcontrol",
+     "uri": "https://tracker.bugcrowd.com"
+    },
+    "api|Test by AN": {
+     "cat": "api",
+     "desc": "6b4d1ae3419f",
+     "group": "Primary Targets",
+     "in": true,
+     "name": "Test by AN",
+     "uri": "http://www.bugcrowd.com"
+    },
+    "api|api.bugcrowd.com": {
+     "cat": "api",
+     "desc": "da39a3ee5e6b",
+     "group": "Primary Targets",
+     "in": true,
+     "name": "api.bugcrowd.com",
+     "uri": "https://api.bugcrowd.com"
+    },
+    "other|All IT-Managed Third-Party Services and Infrastructure": {
+     "cat": "other",
+     "desc": "da39a3ee5e6b",
+     "group": "Primary Targets",
+     "in": true,
+     "name": "All IT-Managed Third-Party Services and Infrastructure",
+     "uri": ""
+    },
+    "website|docs.bugcrowd.com": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "Out of Scope",
+     "in": false,
+     "name": "docs.bugcrowd.com",
+     "uri": "https://docs.bugcrowd.com/"
+    },
+    "website|researcherdocs.bugcrowd.com": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "Out of Scope",
+     "in": false,
+     "name": "researcherdocs.bugcrowd.com",
+     "uri": ""
+    },
+    "website|www.bugcrowd.com": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "Primary Targets",
+     "in": true,
+     "name": "www.bugcrowd.com",
+     "uri": "https://www.bugcrowd.com"
+    }
+   }
+  },
+  "/engagements/hackme-QA": {
+   "groups": {
+    "Out of Scope": {
+     "desc": "da39a3ee5e6b",
+     "in": false,
+     "reward": null
+    },
+    "Primary Targets": {
+     "desc": "da39a3ee5e6b",
+     "in": true,
+     "reward": null
+    }
+   },
+   "name": "Hack Me! (Copy) -QA test",
    "targets": {
     "api|Crowdcontrol": {
      "cat": "api",
