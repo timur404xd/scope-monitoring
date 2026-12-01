@@ -17166,7 +17166,6 @@
      "reward": null
     }
    },
-   "missing_since": 1796081430.3723443,
    "name": "Consumer Product Safety Commission (CPSC) Vulnerability Disclosure Program",
    "targets": {
     "website|apps.saferproducts.gov/cgi-bin/dotnetapps/StateContractor/": {
@@ -22704,7 +22703,6 @@
      "reward": null
     }
    },
-   "missing_since": 1796081430.3723443,
    "name": "Federal Retirement Thrift Investment Board : Vulnerability Disclosure Program",
    "targets": {
     "other|52.6.47.227": {
@@ -23794,7 +23792,6 @@
      "reward": null
     }
    },
-   "missing_since": 1796083236.0147588,
    "name": "U.S. General Services Administration - Vulnerability Disclosure Program",
    "targets": {
     "website|*.acquisition.gov": {
@@ -37476,7 +37473,6 @@
      "reward": null
     }
    },
-   "missing_since": 1796082328.493823,
    "name": "National Credit Union Administration (NCUA) Vulnerability Disclosure Program",
    "targets": {
     "website|*.mycreditunion.gov": {
@@ -51073,7 +51069,6 @@
      "reward": null
     }
    },
-   "missing_since": 1796082328.493823,
    "name": "Railroad Retirement Board - Vulnerability Disclosure Program",
    "targets": {
     "website|*.rrb.gov": {
@@ -60532,7 +60527,6 @@
      "reward": null
     }
    },
-   "missing_since": 1796082328.493823,
    "name": "Udall Foundation Vulnerability Disclosure Program",
    "targets": {
     "website|*.ecr.gov": {
