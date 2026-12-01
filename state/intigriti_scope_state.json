@@ -10296,6 +10296,13 @@
      "tier": "No Bounty",
      "type": "Android"
     },
+    "Url|api.contentflow.prod.storebrand.nobly.dk": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "api.contentflow.prod.storebrand.nobly.dk",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
     "Url|f29baf0e-81df-4090-a5a5-f33cb9566b0d.storebrand.no": {
      "desc": "da39a3ee5e6b",
      "endpoint": "f29baf0e-81df-4090-a5a5-f33cb9566b0d.storebrand.no",
@@ -10308,6 +10315,90 @@
      "endpoint": "kvadrat.no",
      "in": false,
      "tier": "Out Of Scope",
+     "type": "Url"
+    },
+    "Url|storebrand.app.onbaseprod.nobly.dk": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "storebrand.app.onbaseprod.nobly.dk",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|storebrand.app.onbasetst.nobly.dk": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "storebrand.app.onbasetst.nobly.dk",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|storebrand.appmtls.onbaseprod.nobly.dk": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "storebrand.appmtls.onbaseprod.nobly.dk",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|storebrand.appmtls.onbasetst.nobly.dk": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "storebrand.appmtls.onbasetst.nobly.dk",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|storebrand.coco.api.onbasedev.nobly.dk": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "storebrand.coco.api.onbasedev.nobly.dk",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|storebrand.coco.api.onbasetst.nobly.dk": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "storebrand.coco.api.onbasetst.nobly.dk",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|storebrand.coco.onbasetst.nobly.dk": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "storebrand.coco.onbasetst.nobly.dk",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|storebrand.guacamoleprod.nobly.dk": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "storebrand.guacamoleprod.nobly.dk",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|storebrand.onbaseprod.nobly.dk": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "storebrand.onbaseprod.nobly.dk",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|storebrand.onbasetst.nobly.dk": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "storebrand.onbasetst.nobly.dk",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|storebrand.remoteapp.onbase.nobly.dk": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "storebrand.remoteapp.onbase.nobly.dk",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|storebrand.signature.api.prod.nobly.dk": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "storebrand.signature.api.prod.nobly.dk",
+     "in": true,
+     "tier": "No Bounty",
      "type": "Url"
     },
     "Url|viavika.no": {
