@@ -8495,6 +8495,35 @@
     "tooling": 1
    }
   },
+  "3359b153-7aa5-4cd1-8b78-27957880e874": {
+   "assets": {
+    "Url|https://app.hex.tech": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "https://app.hex.tech",
+     "in": true,
+     "tier": "Tier 1",
+     "type": "Url"
+    },
+    "Url|https://hex.tech": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "https://hex.tech",
+     "in": true,
+     "tier": "Tier 2",
+     "type": "Url"
+    }
+   },
+   "name": "Hex Vulnerability Disclosure Program",
+   "program": {
+    "bounty": "0.0 - 0.0 USD",
+    "confidentiality": "Public"
+   },
+   "rules": {
+    "desc": "3b2f4c950ec2",
+    "safe_harbour": true,
+    "testing": "d412ba8724b0",
+    "tooling": null
+   }
+  },
   "36b43674-b66e-44a8-a8ea-b30a115cb2a5": {
    "assets": {
     "Android|eu.coolblue.shop": {
