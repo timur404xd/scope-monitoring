@@ -52901,6 +52901,14 @@
      "name": "*.shuffle.us",
      "uri": ""
     },
+    "website|Payment & Wallet Systems": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "Out of Scope",
+     "in": false,
+     "name": "Payment & Wallet Systems",
+     "uri": ""
+    },
     "website|https://shuffle.store": {
      "cat": "website",
      "desc": "da39a3ee5e6b",
