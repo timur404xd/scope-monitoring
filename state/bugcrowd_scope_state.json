@@ -40008,6 +40008,14 @@
      "name": "ir.octopus.com",
      "uri": ""
     },
+    "other|portal.octopus.com": {
+     "cat": "other",
+     "desc": "da39a3ee5e6b",
+     "group": "Out of scope targets",
+     "in": false,
+     "name": "portal.octopus.com",
+     "uri": ""
+    },
     "website| partners.octopus.com": {
      "cat": "website",
      "desc": "da39a3ee5e6b",
