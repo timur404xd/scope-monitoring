@@ -29951,8 +29951,8 @@
     "SourceCode|https://github.com/digitalocean/terraform-provider-digitalocean": {
      "desc": "eb36f2e10395",
      "endpoint": "https://github.com/digitalocean/terraform-provider-digitalocean",
-     "in": false,
-     "tier": "Out Of Scope",
+     "in": true,
+     "tier": "No Bounty",
      "type": "SourceCode"
     },
     "Url|amd.digitalocean.com": {
