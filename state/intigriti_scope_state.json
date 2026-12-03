@@ -13184,6 +13184,161 @@
     "tooling": 5
    }
   },
+  "5f29e1eb-85e8-4d99-9b52-b809f06de633": {
+   "assets": {
+    "Android|be.bpost.mobilecard": {
+     "desc": "0889691c773d",
+     "endpoint": "be.bpost.mobilecard",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Android"
+    },
+    "Android|be.bpost.mybpost": {
+     "desc": "ba5ecdedaea4",
+     "endpoint": "be.bpost.mybpost",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Android"
+    },
+    "Device|bpost Parcel Lockers": {
+     "desc": "50a9ac927823",
+     "endpoint": "bpost Parcel Lockers",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Device"
+    },
+    "Url|career.bpost.be": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "career.bpost.be",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|dmm.bpost.be": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "dmm.bpost.be",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|eshop.bpost.be": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "eshop.bpost.be",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|imove.bpost.cloud": {
+     "desc": "4df114b04eb0",
+     "endpoint": "imove.bpost.cloud",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|maxiresponse.bpost.be": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "maxiresponse.bpost.be",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|my.bpost.be": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "my.bpost.be",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|procuration.bpost.be": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "procuration.bpost.be",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|quickstamp-gb.bpost.be": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "quickstamp-gb.bpost.be",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|register.bpost.be": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "register.bpost.be",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|validationlist.bpost.be": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "validationlist.bpost.be",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|www.bpost.be": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "www.bpost.be",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|www.bpost2.be": {
+     "desc": "e4b088faa306",
+     "endpoint": "www.bpost2.be",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Wildcard|*.acbpost.be": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "*.acbpost.be",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Wildcard"
+    },
+    "Wildcard|*.bpost.be": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "*.bpost.be",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Wildcard"
+    },
+    "Wildcard|*.bpost.cloud": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "*.bpost.cloud",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Wildcard"
+    },
+    "Wildcard|*.landmarkglobal-group.com": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "*.landmarkglobal-group.com",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Wildcard"
+    },
+    "Wildcard|*.stbpost.be": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "*.stbpost.be",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Wildcard"
+    }
+   },
+   "name": "Bpost",
+   "program": {
+    "bounty": "0.0 - 0.0 EUR",
+    "confidentiality": "Public"
+   },
+   "rules": {
+    "desc": "10059e9a49ff",
+    "safe_harbour": true,
+    "testing": "4aeaaccb17fe",
+    "tooling": 5
+   }
+  },
   "602b4785-333e-457e-bff8-e7a585693099": {
    "assets": {
     "Url|www.mediahuis.be": {
