@@ -16644,6 +16644,14 @@
    },
    "name": "CoStar Vulnerability Disclosure Engagement",
    "targets": {
+    "api|https://www.domain.com.au/phoenix/api/simple-enquiry": {
+     "cat": "api",
+     "desc": "da39a3ee5e6b",
+     "group": "Out-of-Scope",
+     "in": false,
+     "name": "https://www.domain.com.au/phoenix/api/simple-enquiry",
+     "uri": "https://www.domain.com.au/phoenix/api/simple-enquiry"
+    },
     "website|AM:PM Hotels": {
      "cat": "website",
      "desc": "da39a3ee5e6b",
@@ -16675,6 +16683,14 @@
      "in": true,
      "name": "After 55",
      "uri": "https://www.after55.com"
+    },
+    "website|AllHomes": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "In Scope",
+     "in": true,
+     "name": "AllHomes",
+     "uri": "https://*.allhomes.com.au"
     },
     "website|Apartment Finder": {
      "cat": "website",
@@ -16748,6 +16764,14 @@
      "name": "Attachment Handler",
      "uri": "https://attachments-handler-us-east-1.prd.attachments.aws.dshrp.com/"
     },
+    "website|Bid tracker": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "In Scope",
+     "in": true,
+     "name": "Bid tracker",
+     "uri": "https://*.bidtracker.com.au"
+    },
     "website|BizBuySell": {
      "cat": "website",
      "desc": "da39a3ee5e6b",
@@ -16795,6 +16819,14 @@
      "in": true,
      "name": "Buy Matterport",
      "uri": "https://dev-buy.matterport.com/"
+    },
+    "website|CampaignTrack": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "In Scope",
+     "in": true,
+     "name": "CampaignTrack",
+     "uri": "https://*.campaigntrack.com"
     },
     "website|Capture Services": {
      "cat": "website",
@@ -16868,6 +16900,22 @@
      "name": "CoStar Suite Payment Services",
      "uri": "https://accout.costar.com"
     },
+    "website|Commercial Realestate": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "In Scope",
+     "in": true,
+     "name": "Commercial Realestate",
+     "uri": "https://*.commercialrealestate.com.au"
+    },
+    "website|Commercial View": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "In Scope",
+     "in": true,
+     "name": "Commercial View",
+     "uri": "https://*.commercialview.com.au"
+    },
     "website|Corporate Housing": {
      "cat": "website",
      "desc": "da39a3ee5e6b",
@@ -16907,6 +16955,38 @@
      "in": true,
      "name": "Discover Matterport",
      "uri": "https://discover.matterport.com/"
+    },
+    "website|Domain": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "In Scope",
+     "in": true,
+     "name": "Domain",
+     "uri": "https://*.domain.com.au"
+    },
+    "website|Domain Developer": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "In Scope",
+     "in": true,
+     "name": "Domain Developer",
+     "uri": "https://developer.domain.com.au/"
+    },
+    "website|Domain Job Track": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "In Scope",
+     "in": true,
+     "name": "Domain Job Track",
+     "uri": "https://*.jobtrackstudio.com"
+    },
+    "website|Domain Users": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "In Scope",
+     "in": true,
+     "name": "Domain Users",
+     "uri": "https://users.domain.com.au/"
     },
     "website|Field Research": {
      "cat": "website",
@@ -17076,6 +17156,14 @@
      "name": "Power Broker",
      "uri": "https://www.costarpowerbrokers.com/"
     },
+    "website|PriceFinder": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "In Scope",
+     "in": true,
+     "name": "PriceFinder",
+     "uri": "https://*.pricefinder.com.au"
+    },
     "website|Property Control Center": {
      "cat": "website",
      "desc": "da39a3ee5e6b",
@@ -17083,6 +17171,46 @@
      "in": true,
      "name": "Property Control Center",
      "uri": "https://www.propertycontrolcenter.com/"
+    },
+    "website|Real Hub App": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "In Scope",
+     "in": true,
+     "name": "Real Hub App",
+     "uri": "https://*.realhubapp.com"
+    },
+    "website|RealHub": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "In Scope",
+     "in": true,
+     "name": "RealHub",
+     "uri": "https://*.realhub.com.au"
+    },
+    "website|Realbase": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "In Scope",
+     "in": true,
+     "name": "Realbase",
+     "uri": "https://*.realbase.io"
+    },
+    "website|Realtime Agent": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "In Scope",
+     "in": true,
+     "name": "Realtime Agent",
+     "uri": "https://*.realtimeagent.com.au"
+    },
+    "website|Skylight": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "In Scope",
+     "in": true,
+     "name": "Skylight",
+     "uri": "https://skylight.domain.com.au/"
     },
     "website|Support Matterport": {
      "cat": "website",
@@ -17155,6 +17283,38 @@
      "in": true,
      "name": "Westside Rentals",
      "uri": "https://www.westsiderentals.com/"
+    },
+    "website|https://agent.domain.com.au/contact-us/": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "Out-of-Scope",
+     "in": false,
+     "name": "https://agent.domain.com.au/contact-us/",
+     "uri": "https://agent.domain.com.au/contact-us/"
+    },
+    "website|https://agent.domain.com.au/wp-admin/admin-ajax.php": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "Out-of-Scope",
+     "in": false,
+     "name": "https://agent.domain.com.au/wp-admin/admin-ajax.php",
+     "uri": "https://agent.domain.com.au/wp-admin/admin-ajax.php"
+    },
+    "website|https://www.allhomes.com.au/wsvc/listing/sale/*/contact": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "Out-of-Scope",
+     "in": false,
+     "name": "https://www.allhomes.com.au/wsvc/listing/sale/*/contact",
+     "uri": "https://www.allhomes.com.au/wsvc/listing/sale/*/contact"
+    },
+    "website|https://www.realtimeagent.com.au/wp-admin/admin-ajax.php": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "Out-of-Scope",
+     "in": false,
+     "name": "https://www.realtimeagent.com.au/wp-admin/admin-ajax.php",
+     "uri": "https://www.realtimeagent.com.au/wp-admin/admin-ajax.php"
     }
    }
   },
