@@ -30297,6 +30297,63 @@
     "tooling": 10
    }
   },
+  "e0ac2c7c-c509-4afd-9c1b-ad8254e2d705": {
+   "assets": {
+    "Url|Kilo Code CLI": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "Kilo Code CLI",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|Kilo Code JetBrains Extension": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "Kilo Code JetBrains Extension",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|Kilo Code VS Code Extension": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "Kilo Code VS Code Extension",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|github.com/Kilo-Org/cloud (source code)": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "github.com/Kilo-Org/cloud (source code)",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Url|github.com/Kilo-Org/kilocode (source code)": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "github.com/Kilo-Org/kilocode (source code)",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Url"
+    },
+    "Wildcard|kilo.ai domain (with wildcard *.kilo.ai)": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "kilo.ai domain (with wildcard *.kilo.ai)",
+     "in": true,
+     "tier": "No Bounty",
+     "type": "Wildcard"
+    }
+   },
+   "name": "KiloCode Vulnerability Disclosure Program",
+   "program": {
+    "bounty": "0.0 - 0.0 USD",
+    "confidentiality": "Public"
+   },
+   "rules": {
+    "desc": "25d5ded767d9",
+    "safe_harbour": true,
+    "testing": "d412ba8724b0",
+    "tooling": null
+   }
+  },
   "e0f19fd6-88c1-46f3-a42f-855a9ba0294c": {
    "assets": {
     "Url|designer.intertoys.nl": {
