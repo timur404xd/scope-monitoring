@@ -28350,49 +28350,6 @@
     "tooling": 1
    }
   },
-  "cb165773-8a3c-4bf9-9e12-ebf787431093": {
-   "assets": {
-    "Url|jobs.mindtheproduct.com": {
-     "desc": "ccb6e4dc6b0d",
-     "endpoint": "jobs.mindtheproduct.com",
-     "in": true,
-     "tier": "Tier 2",
-     "type": "Url"
-    },
-    "Url|www.mindtheproduct.com": {
-     "desc": "72532146d982",
-     "endpoint": "www.mindtheproduct.com",
-     "in": true,
-     "tier": "Tier 2",
-     "type": "Url"
-    },
-    "Url|www.pendo.io": {
-     "desc": "8dc5446673c2",
-     "endpoint": "www.pendo.io",
-     "in": true,
-     "tier": "Tier 2",
-     "type": "Url"
-    },
-    "Url|zelta.ai": {
-     "desc": "2cd3fbcb0fc0",
-     "endpoint": "zelta.ai",
-     "in": true,
-     "tier": "Tier 2",
-     "type": "Url"
-    }
-   },
-   "name": "Pendo Marketing",
-   "program": {
-    "bounty": "120.0 - 2400.0 USD",
-    "confidentiality": "InviteOnly"
-   },
-   "rules": {
-    "desc": "c07f262d0b65",
-    "safe_harbour": true,
-    "testing": "c4b2e9ccd4a1",
-    "tooling": 10
-   }
-  },
   "cb6ea828-8713-47d7-a806-c27e6e6d97b1": {
    "assets": {
     "Url|backend-bt.expert.de/backend/wysiwyg": {
