@@ -38858,12 +38858,12 @@
      "name": "NordLocker Windows",
      "uri": "https://nordlocker.com/download/windows/"
     },
-    "other|NordPass Browser extensions - Chrome": {
+    "other|NordPass Browser extension - Chrome": {
      "cat": "other",
      "desc": "da39a3ee5e6b",
      "group": "In Scope - Secondary",
      "in": true,
-     "name": "NordPass Browser extensions - Chrome",
+     "name": "NordPass Browser extension - Chrome",
      "uri": "https://nordpass.com/download/chrome/"
     },
     "other|NordPass Linux": {
@@ -39138,20 +39138,20 @@
      "name": "NordLocker Web Application",
      "uri": "https://*.nordlocker.com"
     },
-    "website|NordPass Browser extensions - Edge": {
+    "website|NordPass Browser extension - Edge": {
      "cat": "website",
      "desc": "da39a3ee5e6b",
      "group": "In Scope - Secondary",
      "in": true,
-     "name": "NordPass Browser extensions - Edge",
+     "name": "NordPass Browser extension - Edge",
      "uri": "https://nordpass.com/download/edge/"
     },
-    "website|NordPass Browser extensions - Firefox": {
+    "website|NordPass Browser extension - Firefox": {
      "cat": "website",
      "desc": "da39a3ee5e6b",
      "group": "In Scope - Secondary",
      "in": true,
-     "name": "NordPass Browser extensions - Firefox",
+     "name": "NordPass Browser extension - Firefox",
      "uri": "https://nordpass.com/download/firefox/"
     },
     "website|NordPass Web Application": {
