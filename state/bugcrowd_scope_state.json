@@ -39984,6 +39984,14 @@
    },
    "name": "Octopus",
    "targets": {
+    "other|*.dev.octopus.com": {
+     "cat": "other",
+     "desc": "da39a3ee5e6b",
+     "group": "Out of scope targets",
+     "in": false,
+     "name": "*.dev.octopus.com",
+     "uri": ""
+    },
     "other|Octopus Deploy Git Repo": {
      "cat": "other",
      "desc": "da39a3ee5e6b",
@@ -40006,6 +40014,14 @@
      "group": "Out of scope targets",
      "in": false,
      "name": "ir.octopus.com",
+     "uri": ""
+    },
+    "other|learning.octopus.com": {
+     "cat": "other",
+     "desc": "da39a3ee5e6b",
+     "group": "Out of scope targets",
+     "in": false,
+     "name": "learning.octopus.com",
      "uri": ""
     },
     "other|portal.octopus.com": {
