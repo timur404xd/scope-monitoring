@@ -9249,6 +9249,14 @@
    },
    "name": "Balsamiq for Atlassian Products",
    "targets": {
+    "other|https://marketplace.atlassian.com/apps/1204537926/balsamiq-wireframes-zero-egress-for-jira?hosting=cloud&tab=overview": {
+     "cat": "other",
+     "desc": "da39a3ee5e6b",
+     "group": "In Scope Targets",
+     "in": true,
+     "name": "https://marketplace.atlassian.com/apps/1204537926/balsamiq-wireframes-zero-egress-for-jira?hosting=cloud&tab=overview",
+     "uri": "https://marketplace.atlassian.com/apps/1204537926/balsamiq-wireframes-zero-egress-for-jira?hosting=cloud&tab=overview"
+    },
     "other|https://marketplace.atlassian.com/apps/1212796/balsamiq-wireframes-for-jira-cloud?hosting=cloud&tab=overview": {
      "cat": "other",
      "desc": "da39a3ee5e6b",
@@ -9272,6 +9280,14 @@
      "in": true,
      "name": "https://marketplace.atlassian.com/apps/256/balsamiq-wireframes-for-confluence?hosting=datacenter&tab=overview",
      "uri": "https://marketplace.atlassian.com/apps/256/balsamiq-wireframes-for-confluence?hosting=datacenter&tab=overview"
+    },
+    "other|https://marketplace.atlassian.com/apps/3517242819/balsamiq-wireframes-zero-egress-for-confluence?hosting=cloud&tab=overview": {
+     "cat": "other",
+     "desc": "da39a3ee5e6b",
+     "group": "In Scope Targets",
+     "in": true,
+     "name": "https://marketplace.atlassian.com/apps/3517242819/balsamiq-wireframes-zero-egress-for-confluence?hosting=cloud&tab=overview",
+     "uri": "https://marketplace.atlassian.com/apps/3517242819/balsamiq-wireframes-zero-egress-for-confluence?hosting=cloud&tab=overview"
     },
     "other|https://marketplace.atlassian.com/apps/5161/balsamiq-wireframes-for-jira?hosting=datacenter&tab=overview": {
      "cat": "other",
@@ -38817,6 +38833,22 @@
      "in": true,
      "name": "NordLayer Browser extension - Chrome",
      "uri": "https://chromewebstore.google.com/detail/nordlayer-browser-extensi/pilehkefiejmhdldhbajgajlcgggohkj"
+    },
+    "other|NordLayer Browser extension - Edge": {
+     "cat": "other",
+     "desc": "da39a3ee5e6b",
+     "group": "In Scope - Secondary",
+     "in": true,
+     "name": "NordLayer Browser extension - Edge",
+     "uri": "https://microsoftedge.microsoft.com/addons/detail/nordlayer-browser-extensi/gilhijpofjplcglofihdifngpfkllphh"
+    },
+    "other|NordLayer Browser extension - Firefox": {
+     "cat": "other",
+     "desc": "da39a3ee5e6b",
+     "group": "In Scope - Secondary",
+     "in": true,
+     "name": "NordLayer Browser extension - Firefox",
+     "uri": "https://downloads.nordlayer.com/ext/latest.xpi"
     },
     "other|NordLayer Linux": {
      "cat": "other",
