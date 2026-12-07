@@ -22572,7 +22572,7 @@
      "type": "Url"
     },
     "Url|codes.cornelsen.de": {
-     "desc": "af3e44909324",
+     "desc": "06cda53dbbb3",
      "endpoint": "codes.cornelsen.de",
      "in": true,
      "tier": "Tier 3",
@@ -22607,7 +22607,7 @@
      "type": "Url"
     },
     "Url|id.cornelsen.de": {
-     "desc": "f10aae77970d",
+     "desc": "6f5329a6c508",
      "endpoint": "id.cornelsen.de",
      "in": true,
      "tier": "Tier 1",
@@ -22712,7 +22712,7 @@
      "type": "Wildcard"
     },
     "Wildcard|*.cornelsen.de": {
-     "desc": "2e5fea50bc69",
+     "desc": "d67671f6b20a",
      "endpoint": "*.cornelsen.de",
      "in": true,
      "tier": "Tier 2",
@@ -22754,7 +22754,7 @@
      "type": "Wildcard"
     },
     "Wildcard|*.duden.de": {
-     "desc": "df967525d5de",
+     "desc": "d906d8985291",
      "endpoint": "*.duden.de",
      "in": true,
      "tier": "Tier 3",
