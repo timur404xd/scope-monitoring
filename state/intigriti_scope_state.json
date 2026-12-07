@@ -4598,9 +4598,9 @@
      "tier": "Tier 2",
      "type": "Android"
     },
-    "Android|Salto KS Keychain android application": {
+    "Android|Salto KS Keychain Android application": {
      "desc": "b7151633a8b1",
-     "endpoint": "Salto KS Keychain android application",
+     "endpoint": "Salto KS Keychain Android application",
      "in": true,
      "tier": "Tier 2",
      "type": "Android"
