@@ -1236,6 +1236,42 @@
     "tooling": 5
    }
   },
+  "02e82a8c-5c5d-46ed-8af3-4beb3fde8bb0": {
+   "assets": {
+    "Url|secure.telegraph.co.uk": {
+     "desc": "7943d8f068e1",
+     "endpoint": "secure.telegraph.co.uk",
+     "in": true,
+     "tier": "Tier 2",
+     "type": "Url"
+    },
+    "Url|telegraphmediagroup.com": {
+     "desc": "40bc7b386195",
+     "endpoint": "telegraphmediagroup.com",
+     "in": true,
+     "tier": "Tier 2",
+     "type": "Url"
+    },
+    "Wildcard|*.telegraph.co.uk": {
+     "desc": "7bc6e36de05c",
+     "endpoint": "*.telegraph.co.uk",
+     "in": true,
+     "tier": "Tier 2",
+     "type": "Wildcard"
+    }
+   },
+   "name": "The Telegraph VDP",
+   "program": {
+    "bounty": "0.0 - 0.0 EUR",
+    "confidentiality": "Public"
+   },
+   "rules": {
+    "desc": "809a71c31e5c",
+    "safe_harbour": false,
+    "testing": "21ce59b2c31a",
+    "tooling": null
+   }
+  },
   "03cf1a7b-fffb-491e-9161-6d967714a284": {
    "assets": {
     "Other|Ticketing Widget": {
