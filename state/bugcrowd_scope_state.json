@@ -9154,7 +9154,6 @@
      }
     }
    },
-   "missing_since": 1796708723.9749951,
    "name": "Backblaze",
    "targets": {
     "android|Backblaze Android mobile application": {
@@ -20324,6 +20323,7 @@
      }
     }
    },
+   "missing_since": 1796709635.872198,
    "name": "eazyBI",
    "targets": {
     "website|docs.eazybi.com": {
@@ -33833,14 +33833,6 @@
      "in": true,
      "name": "Mall of Egypt Android",
      "uri": "https://apps.apple.com/in/app/mall-of-egypt-official-app/id1441905105"
-    },
-    "android|https://play.google.com/store/apps/details?id=com.belongi.moe": {
-     "cat": "android",
-     "desc": "da39a3ee5e6b",
-     "group": "Mall of Emirates",
-     "in": true,
-     "name": "https://play.google.com/store/apps/details?id=com.belongi.moe",
-     "uri": "https://play.google.com/store/apps/details?id=com.belongi.moe"
     },
     "api|https://api.mafshoppingmalls.com": {
      "cat": "api",
