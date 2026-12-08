@@ -4364,95 +4364,11 @@
      "tier": "Tier 2",
      "type": "Url"
     },
-    "Url|apmaemma.com": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "apmaemma.com",
-     "in": false,
-     "tier": "Out Of Scope",
-     "type": "Url"
-    },
-    "Url|bana1-4.wartsila.com": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "bana1-4.wartsila.com",
-     "in": false,
-     "tier": "Out Of Scope",
-     "type": "Url"
-    },
-    "Url|fire-engine-devcon-api.wartsila.com": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "fire-engine-devcon-api.wartsila.com",
-     "in": false,
-     "tier": "Out Of Scope",
-     "type": "Url"
-    },
-    "Url|ftp.wartsila.com": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "ftp.wartsila.com",
-     "in": false,
-     "tier": "Out Of Scope",
-     "type": "Url"
-    },
-    "Url|nacos-configurator-api.wartsila.com": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "nacos-configurator-api.wartsila.com",
-     "in": false,
-     "tier": "Out Of Scope",
-     "type": "Url"
-    },
-    "Url|tics.wartsila.com": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "tics.wartsila.com",
-     "in": false,
-     "tier": "Out Of Scope",
-     "type": "Url"
-    },
-    "Url|webftp.wartsila.com": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "webftp.wartsila.com",
-     "in": false,
-     "tier": "Out Of Scope",
-     "type": "Url"
-    },
-    "Wildcard|*.apmaemma.com": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "*.apmaemma.com",
-     "in": false,
-     "tier": "Out Of Scope",
-     "type": "Wildcard"
-    },
-    "Wildcard|*.hamworthy.com": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "*.hamworthy.com",
-     "in": false,
-     "tier": "Out Of Scope",
-     "type": "Wildcard"
-    },
-    "Wildcard|*.jovyatlas.com": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "*.jovyatlas.com",
-     "in": false,
-     "tier": "Out Of Scope",
-     "type": "Wildcard"
-    },
-    "Wildcard|*.transas.com": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "*.transas.com",
-     "in": false,
-     "tier": "Out Of Scope",
-     "type": "Wildcard"
-    },
     "Wildcard|*.wartsila.com": {
      "desc": "da39a3ee5e6b",
      "endpoint": "*.wartsila.com",
      "in": true,
      "tier": "Tier 2",
-     "type": "Wildcard"
-    },
-    "Wildcard|*.wartsilaoxforum.com": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "*.wartsilaoxforum.com",
-     "in": false,
-     "tier": "Out Of Scope",
      "type": "Wildcard"
     }
    },
