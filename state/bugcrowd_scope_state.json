@@ -519,7 +519,7 @@
   "/engagements/ziffdavis-vdp-pro",
   "/engagements/zola-mbb-og"
  ],
- "last_heartbeat": 1796688922.7457478,
+ "last_heartbeat": 1796710522.8850853,
  "programs": {
   "/engagements/CCData-mbb-og": {
    "groups": {
@@ -20323,7 +20323,6 @@
      }
     }
    },
-   "missing_since": 1796709635.872198,
    "name": "eazyBI",
    "targets": {
     "website|docs.eazybi.com": {
@@ -33484,6 +33483,14 @@
      "in": true,
      "name": "Share Rewards Android App",
      "uri": "https://play.google.com/store/apps/details?id=com.maf.share&hl=en_US&gl=US"
+    },
+    "android|https://play.google.com/store/apps/details?id=com.belongi.moe": {
+     "cat": "android",
+     "desc": "da39a3ee5e6b",
+     "group": "MPASS Targets",
+     "in": true,
+     "name": "https://play.google.com/store/apps/details?id=com.belongi.moe",
+     "uri": "https://play.google.com/store/apps/details?id=com.belongi.moe"
     },
     "api|https://maf-holding-prod.apigee.net": {
      "cat": "api",
