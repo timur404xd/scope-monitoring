@@ -25946,13 +25946,13 @@
      "in": true,
      "reward": {
       "p1MaxCents": 2500000,
-      "p1MinCents": 450000,
+      "p1MinCents": 250000,
       "p2MaxCents": 750000,
-      "p2MinCents": 350000,
+      "p2MinCents": 150000,
       "p3MaxCents": 250000,
-      "p3MinCents": 100000,
+      "p3MinCents": 50000,
       "p4MaxCents": 60000,
-      "p4MinCents": 30000
+      "p4MinCents": 10000
      }
     }
    },
@@ -25998,13 +25998,13 @@
      "name": "Hytale Launcher",
      "uri": ""
     },
-    "website|http://arcanitegames.ca/": {
+    "website|http://hytale.dev": {
      "cat": "website",
      "desc": "da39a3ee5e6b",
      "group": "In Scope ",
      "in": true,
-     "name": "http://arcanitegames.ca/",
-     "uri": "http://arcanitegames.ca/"
+     "name": "http://hytale.dev",
+     "uri": "http://hytale.dev"
     },
     "website|https://accounts.hytale.com/": {
      "cat": "website",
