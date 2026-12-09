@@ -37093,21 +37093,7 @@
   },
   "/engagements/myfitnesspal-mbb": {
    "groups": {
-    "In Scope Targets (Regular)": {
-     "desc": "da39a3ee5e6b",
-     "in": true,
-     "reward": {
-      "p1MaxCents": 450000,
-      "p1MinCents": 350000,
-      "p2MaxCents": 250000,
-      "p2MinCents": 150000,
-      "p3MaxCents": 30000,
-      "p3MinCents": 5000,
-      "p4MaxCents": 5000,
-      "p4MinCents": 5000
-     }
-    },
-    "Mobile application (High priority targets)": {
+    "Mobile applications": {
      "desc": "da39a3ee5e6b",
      "in": true,
      "reward": {
@@ -37121,7 +37107,35 @@
       "p4MinCents": 5000
      }
     },
-    "Out of Scope": {
+    "MyFitnessPal Hosts, Website & APIs": {
+     "desc": "da39a3ee5e6b",
+     "in": true,
+     "reward": {
+      "p1MaxCents": 450000,
+      "p1MinCents": 350000,
+      "p2MaxCents": 250000,
+      "p2MinCents": 150000,
+      "p3MaxCents": 30000,
+      "p3MinCents": 5000,
+      "p4MaxCents": 5000,
+      "p4MinCents": 5000
+     }
+    },
+    "Non-Hosted Web Applications": {
+     "desc": "da39a3ee5e6b",
+     "in": true,
+     "reward": {
+      "p1MaxCents": 225000,
+      "p1MinCents": 175000,
+      "p2MaxCents": 125000,
+      "p2MinCents": 75000,
+      "p3MaxCents": 37500,
+      "p3MinCents": 25000,
+      "p4MaxCents": 15000,
+      "p4MinCents": 10000
+     }
+    },
+    "Out of Scope (DO NOT TEST THESE TARGETS)": {
      "desc": "da39a3ee5e6b",
      "in": false,
      "reward": null
@@ -37132,7 +37146,7 @@
     "android|com.myfitnesspal.android": {
      "cat": "android",
      "desc": "da39a3ee5e6b",
-     "group": "Mobile application (High priority targets)",
+     "group": "Mobile applications",
      "in": true,
      "name": "com.myfitnesspal.android",
      "uri": "https://market.android.com/details?id=com.myfitnesspal.android&rdid=com.myfitnesspal.android"
@@ -37140,7 +37154,7 @@
     "ios|iOS App": {
      "cat": "ios",
      "desc": "da39a3ee5e6b",
-     "group": "Mobile application (High priority targets)",
+     "group": "Mobile applications",
      "in": true,
      "name": "iOS App",
      "uri": "https://apps.apple.com/us/app/myfitnesspal-calorie-counter/id341232718"
@@ -37148,15 +37162,31 @@
     "website|*.myfitnesspal.com": {
      "cat": "website",
      "desc": "da39a3ee5e6b",
-     "group": "In Scope Targets (Regular)",
+     "group": "MyFitnessPal Hosts, Website & APIs",
      "in": true,
      "name": "*.myfitnesspal.com",
      "uri": ""
     },
+    "website|Blog": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "Non-Hosted Web Applications",
+     "in": true,
+     "name": "Blog",
+     "uri": "https://blog.myfitnesspal.com"
+    },
+    "website|News": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "Non-Hosted Web Applications",
+     "in": true,
+     "name": "News",
+     "uri": "https://news.myfitnesspal.com"
+    },
     "website|community-stage.myfitnesspal.com": {
      "cat": "website",
      "desc": "da39a3ee5e6b",
-     "group": "Out of Scope",
+     "group": "Out of Scope (DO NOT TEST THESE TARGETS)",
      "in": false,
      "name": "community-stage.myfitnesspal.com",
      "uri": "https://community-stage.myfitnesspal.com"
@@ -37164,7 +37194,7 @@
     "website|community.myfitnesspal.com": {
      "cat": "website",
      "desc": "da39a3ee5e6b",
-     "group": "Out of Scope",
+     "group": "Out of Scope (DO NOT TEST THESE TARGETS)",
      "in": false,
      "name": "community.myfitnesspal.com",
      "uri": "https://community.myfitnesspal.com"
