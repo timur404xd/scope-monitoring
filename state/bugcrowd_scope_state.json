@@ -62513,6 +62513,20 @@
      "desc": "da39a3ee5e6b",
      "in": false,
      "reward": null
+    },
+    "Upwork MCP server ": {
+     "desc": "da39a3ee5e6b",
+     "in": true,
+     "reward": {
+      "p1MaxCents": 200000,
+      "p1MinCents": 200000,
+      "p2MaxCents": 100000,
+      "p2MinCents": 100000,
+      "p3MaxCents": 50000,
+      "p3MinCents": 50000,
+      "p4MaxCents": 25000,
+      "p4MinCents": 25000
+     }
     }
    },
    "name": "Upwork",
@@ -62548,6 +62562,30 @@
      "in": true,
      "name": "api.upwork.com/graphql",
      "uri": ""
+    },
+    "api|https://mcp.upwork.com/mcp": {
+     "cat": "api",
+     "desc": "da39a3ee5e6b",
+     "group": "Upwork MCP server ",
+     "in": true,
+     "name": "https://mcp.upwork.com/mcp",
+     "uri": "https://mcp.upwork.com/mcp"
+    },
+    "api|https://mcp.upwork.com/register": {
+     "cat": "api",
+     "desc": "da39a3ee5e6b",
+     "group": "Upwork MCP server ",
+     "in": true,
+     "name": "https://mcp.upwork.com/register",
+     "uri": "https://mcp.upwork.com/register"
+    },
+    "api|https://upwork.com/api/v3/oauth2/token": {
+     "cat": "api",
+     "desc": "da39a3ee5e6b",
+     "group": "Upwork MCP server ",
+     "in": true,
+     "name": "https://upwork.com/api/v3/oauth2/token",
+     "uri": "https://upwork.com/api/v3/oauth2/token"
     },
     "api|www.upwork.com/api ": {
      "cat": "api",
