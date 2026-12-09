@@ -4698,6 +4698,20 @@
      "tier": "Tier 2",
      "type": "Url"
     },
+    "Url|https://partner.socialdeal.nl/": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "https://partner.socialdeal.nl/",
+     "in": true,
+     "tier": "Tier 1",
+     "type": "Url"
+    },
+    "Url|https://www.socialdeal.nl/blog/den-bosch/beste-restaurants-c8f0769e7b/": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "https://www.socialdeal.nl/blog/den-bosch/beste-restaurants-c8f0769e7b/",
+     "in": true,
+     "tier": "Tier 2",
+     "type": "Url"
+    },
     "Url|https://www.socialdeal.nl/orderlist/5e834ae0bed5c/63d772e2ed277/": {
      "desc": "da39a3ee5e6b",
      "endpoint": "https://www.socialdeal.nl/orderlist/5e834ae0bed5c/63d772e2ed277/",
