@@ -4684,6 +4684,20 @@
      "tier": "Tier 1",
      "type": "Android"
     },
+    "Url|http://affiliate.socialdeal.nl/": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "http://affiliate.socialdeal.nl/",
+     "in": true,
+     "tier": "Tier 1",
+     "type": "Url"
+    },
+    "Url|http://partner.socialdeal.de/": {
+     "desc": "acf5c72b36a4",
+     "endpoint": "http://partner.socialdeal.de/",
+     "in": true,
+     "tier": "Tier 1",
+     "type": "Url"
+    },
     "Url|http://socialdeal.nl/inspirations/bluemonday/": {
      "desc": "da39a3ee5e6b",
      "endpoint": "http://socialdeal.nl/inspirations/bluemonday/",
