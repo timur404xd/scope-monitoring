@@ -14357,6 +14357,13 @@
      "tier": "Tier 2",
      "type": "Wildcard"
     },
+    "Wildcard|*.circula.com": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "*.circula.com",
+     "in": false,
+     "tier": "Out Of Scope",
+     "type": "Wildcard"
+    },
     "Wildcard|*.personio-internal.de": {
      "desc": "da39a3ee5e6b",
      "endpoint": "*.personio-internal.de",
@@ -32623,6 +32630,13 @@
     "Url|ourjobs.virginmediao2.co.uk": {
      "desc": "da39a3ee5e6b",
      "endpoint": "ourjobs.virginmediao2.co.uk",
+     "in": false,
+     "tier": "Out Of Scope",
+     "type": "Url"
+    },
+    "Url|prioritymomentsggmw-lb.ref.o2.co.uk": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "prioritymomentsggmw-lb.ref.o2.co.uk",
      "in": false,
      "tier": "Out Of Scope",
      "type": "Url"
