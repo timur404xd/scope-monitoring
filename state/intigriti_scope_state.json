@@ -12465,6 +12465,13 @@
      "tier": "No Bounty",
      "type": "Url"
     },
+    "Url|https://auth.mobilevikings.be": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "https://auth.mobilevikings.be",
+     "in": true,
+     "tier": "Tier 1",
+     "type": "Url"
+    },
     "Url|jimmobile.be": {
      "desc": "da39a3ee5e6b",
      "endpoint": "jimmobile.be",
