@@ -65032,6 +65032,14 @@
      "name": "kiwi.partner.viator.com",
      "uri": "https://kiwi.partner.viator.com"
     },
+    "website|mam.viator.com": {
+     "cat": "website",
+     "desc": "da39a3ee5e6b",
+     "group": "Viator Out of Scope Targets",
+     "in": false,
+     "name": "mam.viator.com",
+     "uri": ""
+    },
     "website|operatorresources.viator.com": {
      "cat": "website",
      "desc": "da39a3ee5e6b",
