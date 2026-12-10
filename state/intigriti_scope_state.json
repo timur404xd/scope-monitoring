@@ -15539,6 +15539,13 @@
      "tier": "Tier 2",
      "type": "Wildcard"
     },
+    "Wildcard|*.minggo.io": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "*.minggo.io",
+     "in": true,
+     "tier": "Tier 2",
+     "type": "Wildcard"
+    },
     "Wildcard|*.parentia.be": {
      "desc": "da39a3ee5e6b",
      "endpoint": "*.parentia.be",
