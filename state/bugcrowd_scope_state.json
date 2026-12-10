@@ -5767,6 +5767,7 @@
      }
     }
    },
+   "missing_since": 1796941832.431401,
    "name": "Appsvio Marketplace Bug Bounty",
    "targets": {
     "website|https://marketplace.atlassian.com/apps/1218221/feature-bundle-for-jira-service-management?hosting=cloud&tab=overview": {
