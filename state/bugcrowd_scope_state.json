@@ -27799,14 +27799,6 @@
      "name": "https://pets.webmd.com",
      "uri": "https://pets.webmd.com"
     },
-    "website|https://portalv2.lh360.com": {
-     "cat": "website",
-     "desc": "da39a3ee5e6b",
-     "group": "In Scope",
-     "in": true,
-     "name": "https://portalv2.lh360.com",
-     "uri": "https://portalv2.lh360.com"
-    },
     "website|https://powerpak.com": {
      "cat": "website",
      "desc": "da39a3ee5e6b",
