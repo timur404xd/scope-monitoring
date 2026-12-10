@@ -45294,84 +45294,84 @@
      "desc": "da39a3ee5e6b",
      "in": true,
      "reward": {
-      "p1MaxCents": 250000,
-      "p1MinCents": 150000,
-      "p2MaxCents": 150000,
-      "p2MinCents": 100000,
-      "p3MaxCents": 100000,
-      "p3MinCents": 50000,
-      "p4MaxCents": 50000,
-      "p4MinCents": 5000
+      "p1MaxCents": 500000,
+      "p1MinCents": 300000,
+      "p2MaxCents": 300000,
+      "p2MinCents": 200000,
+      "p3MaxCents": null,
+      "p3MinCents": null,
+      "p4MaxCents": null,
+      "p4MinCents": null
      }
     },
     "In Scope - Origin": {
      "desc": "da39a3ee5e6b",
      "in": true,
      "reward": {
-      "p1MaxCents": 250000,
-      "p1MinCents": 150000,
-      "p2MaxCents": 150000,
-      "p2MinCents": 100000,
-      "p3MaxCents": 100000,
-      "p3MinCents": 50000,
-      "p4MaxCents": 50000,
-      "p4MinCents": 5000
+      "p1MaxCents": 500000,
+      "p1MinCents": 300000,
+      "p2MaxCents": 300000,
+      "p2MinCents": 200000,
+      "p3MaxCents": null,
+      "p3MinCents": null,
+      "p4MaxCents": null,
+      "p4MinCents": null
      }
     },
     "Kinergy": {
      "desc": "da39a3ee5e6b",
      "in": true,
      "reward": {
-      "p1MaxCents": 250000,
-      "p1MinCents": 150000,
-      "p2MaxCents": 150000,
-      "p2MinCents": 100000,
-      "p3MaxCents": 100000,
-      "p3MinCents": 50000,
-      "p4MaxCents": 25000,
-      "p4MinCents": 5000
+      "p1MaxCents": 500000,
+      "p1MinCents": 300000,
+      "p2MaxCents": 300000,
+      "p2MinCents": 200000,
+      "p3MaxCents": null,
+      "p3MinCents": null,
+      "p4MaxCents": null,
+      "p4MinCents": null
      }
     },
     "MyBusiness": {
      "desc": "da39a3ee5e6b",
      "in": true,
      "reward": {
-      "p1MaxCents": 250000,
-      "p1MinCents": 150000,
-      "p2MaxCents": 150000,
-      "p2MinCents": 100000,
-      "p3MaxCents": 100000,
-      "p3MinCents": 50000,
-      "p4MaxCents": 25000,
-      "p4MinCents": 5000
+      "p1MaxCents": 500000,
+      "p1MinCents": 300000,
+      "p2MaxCents": 300000,
+      "p2MinCents": 200000,
+      "p3MaxCents": null,
+      "p3MinCents": null,
+      "p4MaxCents": null,
+      "p4MinCents": null
      }
     },
     "MyConnect": {
      "desc": "da39a3ee5e6b",
      "in": true,
      "reward": {
-      "p1MaxCents": 100000,
-      "p1MinCents": 75000,
-      "p2MaxCents": 75000,
-      "p2MinCents": 50000,
-      "p3MaxCents": 50000,
-      "p3MinCents": 25000,
-      "p4MaxCents": 25000,
-      "p4MinCents": 5000
+      "p1MaxCents": 200000,
+      "p1MinCents": 150000,
+      "p2MaxCents": 150000,
+      "p2MinCents": 100000,
+      "p3MaxCents": null,
+      "p3MinCents": null,
+      "p4MaxCents": null,
+      "p4MinCents": null
      }
     },
     "Origin Zero": {
      "desc": "da39a3ee5e6b",
      "in": true,
      "reward": {
-      "p1MaxCents": 250000,
-      "p1MinCents": 150000,
-      "p2MaxCents": 150000,
-      "p2MinCents": 100000,
-      "p3MaxCents": 100000,
-      "p3MinCents": 50000,
-      "p4MaxCents": 25000,
-      "p4MinCents": 5000
+      "p1MaxCents": 500000,
+      "p1MinCents": 300000,
+      "p2MaxCents": 300000,
+      "p2MinCents": 200000,
+      "p3MaxCents": null,
+      "p3MinCents": null,
+      "p4MaxCents": null,
+      "p4MinCents": null
      }
     },
     "Out of Scope": {
@@ -45388,14 +45388,14 @@
      "desc": "da39a3ee5e6b",
      "in": true,
      "reward": {
-      "p1MaxCents": 250000,
-      "p1MinCents": 150000,
-      "p2MaxCents": 150000,
-      "p2MinCents": 100000,
-      "p3MaxCents": 100000,
-      "p3MinCents": 50000,
-      "p4MaxCents": 50000,
-      "p4MinCents": 5000
+      "p1MaxCents": 500000,
+      "p1MinCents": 300000,
+      "p2MaxCents": 300000,
+      "p2MinCents": 200000,
+      "p3MaxCents": null,
+      "p3MinCents": null,
+      "p4MaxCents": null,
+      "p4MinCents": null
      }
     }
    },
