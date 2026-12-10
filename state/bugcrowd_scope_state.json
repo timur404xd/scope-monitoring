@@ -38703,7 +38703,6 @@
      "reward": null
     }
    },
-   "missing_since": 1796915724.4637055,
    "name": "Nord Security Managed Bug Bounty Engagement",
    "targets": {
     "android|NordLayer Android": {
