@@ -13455,6 +13455,77 @@
     "tooling": null
    }
   },
+  "61366591-2fa1-4d80-aa9b-8c7f6e61f19c": {
+   "assets": {
+    "Url|alumni.harrods.com": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "alumni.harrods.com",
+     "in": true,
+     "tier": "Tier 2",
+     "type": "Url"
+    },
+    "Url|christmas.harrods.com": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "christmas.harrods.com",
+     "in": true,
+     "tier": "Tier 2",
+     "type": "Url"
+    },
+    "Url|dior.beauty.harrods.com": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "dior.beauty.harrods.com",
+     "in": true,
+     "tier": "Tier 2",
+     "type": "Url"
+    },
+    "Url|feedback.harrods.com": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "feedback.harrods.com",
+     "in": true,
+     "tier": "Tier 2",
+     "type": "Url"
+    },
+    "Url|orders.harrods.com": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "orders.harrods.com",
+     "in": true,
+     "tier": "Tier 2",
+     "type": "Url"
+    },
+    "Url|securefiles.harrods.com": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "securefiles.harrods.com",
+     "in": true,
+     "tier": "Tier 2",
+     "type": "Url"
+    },
+    "Url|www.harrods.com": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "www.harrods.com",
+     "in": true,
+     "tier": "Tier 2",
+     "type": "Url"
+    },
+    "Wildcard|*.harrods.com": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "*.harrods.com",
+     "in": true,
+     "tier": "Tier 2",
+     "type": "Wildcard"
+    }
+   },
+   "name": "Harrods VDP",
+   "program": {
+    "bounty": "0.0 - 0.0 GBP",
+    "confidentiality": "Public"
+   },
+   "rules": {
+    "desc": "a65558e5f780",
+    "safe_harbour": true,
+    "testing": "fd7e8f6a1017",
+    "tooling": 5
+   }
+  },
   "618a4498-8882-406f-bfe1-b44b9acd0146": {
    "assets": {
     "IpRange|131.152.0.0/16": {
