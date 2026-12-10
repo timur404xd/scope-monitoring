@@ -3451,14 +3451,6 @@
      "name": "*.tapintoyourbeer.com",
      "uri": "https://tapintoyourbeer.com"
     },
-    "website|*.tapit.com.co": {
-     "cat": "website",
-     "desc": "da39a3ee5e6b",
-     "group": "In scope",
-     "in": true,
-     "name": "*.tapit.com.co",
-     "uri": "https://tapit.com.co"
-    },
     "website|*.techmaz.mx": {
      "cat": "website",
      "desc": "da39a3ee5e6b",
