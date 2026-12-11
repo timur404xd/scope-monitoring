@@ -31930,7 +31930,7 @@
      "desc": "ed16b24bb288",
      "endpoint": "TrueLayer for Magento (Magento plugin)",
      "in": true,
-     "tier": "Tier 2",
+     "tier": "Tier 3",
      "type": "Other"
     },
     "Other|TrueLayer for WooCommerce (WordPress plugin)": {
