@@ -4336,7 +4336,6 @@
      }
     }
    },
-   "missing_since": 1797011124.5617762,
    "name": "Aiven Managed Bug Bounty",
    "targets": {
     "api|api.aiven.io": {
