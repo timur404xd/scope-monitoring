@@ -13242,6 +13242,42 @@
     "tooling": 5
    }
   },
+  "5ffd9713-d65c-4e74-917f-3782ede3e28a": {
+   "assets": {
+    "Url|elini.net": {
+     "desc": "da39a3ee5e6b",
+     "endpoint": "elini.net",
+     "in": true,
+     "tier": "Tier 2",
+     "type": "Url"
+    },
+    "Url|https://elinidemo.chs24.eu/portal/CHS%20Wizard#/wizard-widget-tab0": {
+     "desc": "80e596102d60",
+     "endpoint": "https://elinidemo.chs24.eu/portal/CHS%20Wizard#/wizard-widget-tab0",
+     "in": true,
+     "tier": "Tier 1",
+     "type": "Url"
+    },
+    "Url|https://elinitest.chs24.eu/signin": {
+     "desc": "3772b30ab1d6",
+     "endpoint": "https://elinitest.chs24.eu/signin",
+     "in": true,
+     "tier": "Tier 1",
+     "type": "Url"
+    }
+   },
+   "name": "CHS private",
+   "program": {
+    "bounty": "75.0 - 4000.0 EUR",
+    "confidentiality": "InviteOnly"
+   },
+   "rules": {
+    "desc": "6e8cf590ca59",
+    "safe_harbour": true,
+    "testing": "4aeaaccb17fe",
+    "tooling": 5
+   }
+  },
   "602b4785-333e-457e-bff8-e7a585693099": {
    "assets": {
     "Url|www.mediahuis.be": {
