@@ -13118,7 +13118,7 @@
      "group": "In Scope Targets",
      "in": true,
      "name": "http://starship-emulator.cengage.com/",
-     "uri": "http://starship-emulator.cengage.com/"
+     "uri": ""
     },
     "website|https://*.cengage.co.nz ": {
      "cat": "website",
@@ -13270,7 +13270,7 @@
      "group": "In Scope Targets",
      "in": true,
      "name": "https://a2s.cengage.com/",
-     "uri": "https://a2s.cengage.com/"
+     "uri": ""
     },
     "website|https://gotit.net.au/dosage-calculations": {
      "cat": "website",
@@ -13278,7 +13278,7 @@
      "group": "Australia In Scope Targets",
      "in": true,
      "name": "https://gotit.net.au/dosage-calculations",
-     "uri": "https://gotit.net.au/dosage-calculations"
+     "uri": ""
     },
     "website|https://nldcomprehension.com": {
      "cat": "website",
@@ -13286,7 +13286,7 @@
      "group": "Australia In Scope Targets",
      "in": true,
      "name": "https://nldcomprehension.com",
-     "uri": "https://*.nldcomprehension.com"
+     "uri": ""
     },
     "website|https://pmolcards.com": {
      "cat": "website",
@@ -13294,7 +13294,7 @@
      "group": "Australia In Scope Targets",
      "in": true,
      "name": "https://pmolcards.com",
-     "uri": "https://pmolcards.com"
+     "uri": ""
     },
     "website|https://websuite.visiblebody.com": {
      "cat": "website",
@@ -22811,6 +22811,7 @@
      }
     }
    },
+   "missing_since": 1797010231.8765435,
    "name": "SecureDrop",
    "targets": {
     "other|https://github.com/freedomofpress/securedrop": {
