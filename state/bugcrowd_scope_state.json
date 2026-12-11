@@ -22811,7 +22811,6 @@
      }
     }
    },
-   "missing_since": 1797008431.406427,
    "name": "SecureDrop",
    "targets": {
     "other|https://github.com/freedomofpress/securedrop": {
