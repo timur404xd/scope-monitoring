@@ -25988,84 +25988,6 @@
     "tooling": 5
    }
   },
-  "b2049472-b637-49c3-b9cc-077c676f093c": {
-   "assets": {
-    "Other|Any related Randstad domain": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "Any related Randstad domain",
-     "in": true,
-     "tier": "Tier 2",
-     "type": "Other"
-    },
-    "Url|apps.randstad.in": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "apps.randstad.in",
-     "in": false,
-     "tier": "Out Of Scope",
-     "type": "Url"
-    },
-    "Url|cz.randstad.com": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "cz.randstad.com",
-     "in": false,
-     "tier": "Out Of Scope",
-     "type": "Url"
-    },
-    "Url|grizzlyforce.com": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "grizzlyforce.com",
-     "in": false,
-     "tier": "Out Of Scope",
-     "type": "Url"
-    },
-    "Url|workplace.randstad.in": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "workplace.randstad.in",
-     "in": false,
-     "tier": "Out Of Scope",
-     "type": "Url"
-    },
-    "Wildcard|*.randstad.*": {
-     "desc": "61dd4f241e87",
-     "endpoint": "*.randstad.*",
-     "in": true,
-     "tier": "Tier 2",
-     "type": "Wildcard"
-    },
-    "Wildcard|*.randstad.in": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "*.randstad.in",
-     "in": false,
-     "tier": "Out Of Scope",
-     "type": "Wildcard"
-    },
-    "Wildcard|*.randstadrisesmart.*": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "*.randstadrisesmart.*",
-     "in": true,
-     "tier": "Tier 2",
-     "type": "Wildcard"
-    },
-    "Wildcard|*.risesmart.*": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "*.risesmart.*",
-     "in": true,
-     "tier": "Tier 2",
-     "type": "Wildcard"
-    }
-   },
-   "name": "Randstad",
-   "program": {
-    "bounty": "0.0 - 0.0 EUR",
-    "confidentiality": "Public"
-   },
-   "rules": {
-    "desc": "471ec378675c",
-    "safe_harbour": true,
-    "testing": "fd7e8f6a1017",
-    "tooling": 5
-   }
-  },
   "b31aef04-c63f-429f-b965-f92c94e5eec3": {
    "assets": {
     "Other|All assets owned by or attributable to Dropbox": {
@@ -26439,28 +26361,6 @@
     "desc": "294781d1eb70",
     "safe_harbour": true,
     "testing": "1fd11f9c6831",
-    "tooling": 5
-   }
-  },
-  "baca9d50-2fd8-427f-bd56-e67f7f058573": {
-   "assets": {
-    "Wildcard|*.bmc.nl": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "*.bmc.nl",
-     "in": true,
-     "tier": "Tier 2",
-     "type": "Wildcard"
-    }
-   },
-   "name": "BMC",
-   "program": {
-    "bounty": "0.0 - 0.0 EUR",
-    "confidentiality": "Public"
-   },
-   "rules": {
-    "desc": "098c92841da8",
-    "safe_harbour": true,
-    "testing": "7131b2180b42",
     "tooling": 5
    }
   },
