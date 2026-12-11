@@ -22376,7 +22376,6 @@
      }
     }
    },
-   "missing_since": 1797016533.6201246,
    "name": "Fireblocks MPC Managed Bug Bounty Engagement",
    "targets": {
     "other|github.com/fireblocks/mpc-lib": {
