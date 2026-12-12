@@ -17704,56 +17704,6 @@
     "tooling": 5
    }
   },
-  "82be1e9b-f9ab-45e7-82fd-9ba65be37645": {
-   "assets": {
-    "Url|Any related Tempo-Team domain": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "Any related Tempo-Team domain",
-     "in": true,
-     "tier": "Tier 2",
-     "type": "Url"
-    },
-    "Url|www.tempo-team.be": {
-     "desc": "aea42dafe71a",
-     "endpoint": "www.tempo-team.be",
-     "in": true,
-     "tier": "Tier 2",
-     "type": "Url"
-    },
-    "Url|www.tempo-team.com": {
-     "desc": "44fc9f666be6",
-     "endpoint": "www.tempo-team.com",
-     "in": true,
-     "tier": "Tier 2",
-     "type": "Url"
-    },
-    "Url|www.tempo-team.nl": {
-     "desc": "207e615e5aca",
-     "endpoint": "www.tempo-team.nl",
-     "in": true,
-     "tier": "Tier 2",
-     "type": "Url"
-    },
-    "Wildcard|*.tempo-team.*": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "*.tempo-team.*",
-     "in": true,
-     "tier": "Tier 2",
-     "type": "Wildcard"
-    }
-   },
-   "name": "Tempo-Team ",
-   "program": {
-    "bounty": "0.0 - 0.0 EUR",
-    "confidentiality": "Public"
-   },
-   "rules": {
-    "desc": "94a6244ecffb",
-    "safe_harbour": true,
-    "testing": "4aeaaccb17fe",
-    "tooling": 5
-   }
-  },
   "82c22bcc-73ae-4b33-bcb8-74a302fae028": {
    "assets": {
     "Url|Www.lc.nl": {
@@ -24268,63 +24218,6 @@
     "tooling": 10
    }
   },
-  "acb632b9-2605-47ec-9195-3ffb2f0fcae6": {
-   "assets": {
-    "Url|demo.tendertracker.de": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "demo.tendertracker.de",
-     "in": true,
-     "tier": "Tier 2",
-     "type": "Url"
-    },
-    "Url|www.gulp-shop.de": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "www.gulp-shop.de",
-     "in": true,
-     "tier": "Tier 2",
-     "type": "Url"
-    },
-    "Wildcard|*.gulp.ch": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "*.gulp.ch",
-     "in": true,
-     "tier": "Tier 2",
-     "type": "Wildcard"
-    },
-    "Wildcard|*.gulp.de": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "*.gulp.de",
-     "in": true,
-     "tier": "Tier 2",
-     "type": "Wildcard"
-    },
-    "Wildcard|www.gulp.ch/forum/*": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "www.gulp.ch/forum/*",
-     "in": false,
-     "tier": "Out Of Scope",
-     "type": "Wildcard"
-    },
-    "Wildcard|www.gulp.de/forum/*": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "www.gulp.de/forum/*",
-     "in": false,
-     "tier": "Out Of Scope",
-     "type": "Wildcard"
-    }
-   },
-   "name": "GULP",
-   "program": {
-    "bounty": "0.0 - 0.0 EUR",
-    "confidentiality": "Public"
-   },
-   "rules": {
-    "desc": "cadc8f98c138",
-    "safe_harbour": true,
-    "testing": "4aeaaccb17fe",
-    "tooling": 5
-   }
-  },
   "accb5edd-2337-4c87-9d49-f21a500b3bc0": {
    "assets": {
     "Other|vCenter Server": {
@@ -26432,28 +26325,6 @@
     "desc": "dfcae329794f",
     "safe_harbour": false,
     "testing": "93fdef560b01",
-    "tooling": 5
-   }
-  },
-  "bbc2d49d-6b11-40af-9746-aefa64756928": {
-   "assets": {
-    "Wildcard|*.yacht.nl": {
-     "desc": "da39a3ee5e6b",
-     "endpoint": "*.yacht.nl",
-     "in": true,
-     "tier": "Tier 2",
-     "type": "Wildcard"
-    }
-   },
-   "name": "Yacht",
-   "program": {
-    "bounty": "0.0 - 0.0 EUR",
-    "confidentiality": "Public"
-   },
-   "rules": {
-    "desc": "1f05fb986525",
-    "safe_harbour": true,
-    "testing": "4aeaaccb17fe",
     "tooling": 5
    }
   },
